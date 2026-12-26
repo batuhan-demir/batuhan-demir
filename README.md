@@ -1,8 +1,14 @@
-<h2 align="left">Hi 👋! My name is Batuhan and I'm a backend developer from Turkiye</h2>
+## Hi, I'm Batuhan
 
-###
+I'm a backend developer from Türkiye and a final-year Computer Engineering student, graduating in June 2027. I mostly write Node.js and Go. Most of my code is in private repos, so this page shows only part of what I work on. More at [bdemir.net](https://www.bdemir.net).
 
-<h3 align="left">Hi, I use Github mostly for storing and managing my private code, but I'm planning to start open source projects soon!</h3>
+### Merged open source contributions
+
+- [vuejs/core#16778](https://github.com/vuejs/core/pull/16778): re-parse the transformed template AST on a compiler cache hit
+- [vuejs/core#16796](https://github.com/vuejs/core/pull/16796): support `hasOwnProperty` on null-prototype reactive objects
+- [puppeteer/puppeteer#16019](https://github.com/puppeteer/puppeteer/pull/16019): keep the PDF header and footer blank when their templates are empty
+
+Each fix comes with a test that fails without it.
 
 ###
 
@@ -56,19 +62,10 @@
 ###
 
 <div align="center">
-  <a href="https://instagram.com/batu__dmr" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://twitch.tv/eflinta" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch logo"  />
-  </a>
-  <a href="https://discord.com/users/409371442862620673" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="mailto:iletisim@bdemir.net" target="_blank">
+  <a href="mailto:contact@bdemir.net" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Mail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
   </a>
-  <a href="https://www.linkedin.com/in/batuhan-demir-339a9b206/" target="_blank">
+  <a href="https://www.linkedin.com/in/demirbatuhan/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
   </a>
 </div>
