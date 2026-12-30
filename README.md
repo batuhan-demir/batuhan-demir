@@ -6,10 +6,12 @@ I'm a backend developer from Türkiye and a final-year Computer Engineering stud
 
 - [vuejs/core#16778](https://github.com/vuejs/core/pull/16778): re-parse the transformed template AST on a compiler cache hit
 - [vuejs/core#16796](https://github.com/vuejs/core/pull/16796): support `hasOwnProperty` on null-prototype reactive objects
+- [vuejs/core#16889](https://github.com/vuejs/core/pull/16889): stop watcher cleanups from adding dependencies to the surrounding effect
 - [Automattic/mongoose#16914](https://github.com/Automattic/mongoose/pull/16914): use the filter value instead of the schema default when upserting with a single-element `$all`
 - [Automattic/mongoose#16916](https://github.com/Automattic/mongoose/pull/16916): apply global `maxTimeMS` and `allowDiskUse` to query and aggregation cursors
 - [Automattic/mongoose#16918](https://github.com/Automattic/mongoose/pull/16918): skip schema defaults on `$rename` targets when upserting
 - [puppeteer/puppeteer#16019](https://github.com/puppeteer/puppeteer/pull/16019): keep the PDF header and footer blank when their templates are empty
+- [video-dev/hls.js#8285](https://github.com/video-dev/hls.js/pull/8285): don't emit an error event for aborted fragment loads
 
 Each fix comes with a test that fails without it.
 
