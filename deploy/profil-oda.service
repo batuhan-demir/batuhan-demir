@@ -1,0 +1,16 @@
+[Unit]
+Description=Refresh the GitHub profile room
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=profil-oda
+ExecStart=/opt/profil-oda/tick.sh
+TimeoutStartSec=3min
+MemoryMax=256M
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/profil-oda
