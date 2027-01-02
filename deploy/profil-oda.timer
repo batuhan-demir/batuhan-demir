@@ -1,0 +1,9 @@
+[Unit]
+Description=Refresh the GitHub profile room every hour
+
+[Timer]
+OnCalendar=*:02
+Persistent=true
+
+[Install]
+WantedBy=timers.target
